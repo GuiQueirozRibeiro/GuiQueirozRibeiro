@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.pt.svg" alt="Guilherme Queiroz Ribeiro - Engenheiro de Software" width="100%">
+<img src="assets/header.pt.svg" alt="Gui1111 Queiroz Ribeiro - Engenheiro de Software" width="100%">
 
 <p align="center">
   <a href="https://guilhermequeiroz.dev"><img src="assets/btn-portfolio.pt.svg" height="38" alt="Portfólio"></a>
@@ -57,6 +57,7 @@ Atualmente atuo no **Sistema Boss** (empresa de tecnologia da Agência Sisters e
 ## Aplicativos Publicados nas Lojas Oficiais
 
 ### 🚚 MyConnectedFleet by Michelin
+
 - **Contexto:** Meta / Michelin (2025)
 - **Tecnologias:** Flutter, Dart, BLoC, gRPC, WebSocket
 - **Atuação:** App corporativo de rastreamento e telemetria de frotas globais em tempo real. Implementei a suíte de testes unitários elevando a cobertura de código de menos de 5% para mais de 95%.
@@ -68,6 +69,7 @@ Atualmente atuo no **Sistema Boss** (empresa de tecnologia da Agência Sisters e
   </p>
 
 ### 🎾 ArenaX
+
 - **Contexto:** Exímia Tech / UCB (2025)
 - **Tecnologias:** Flutter, Dart, Firebase, Cloud Functions
 - **Atuação:** Plataforma para gestão de torneios de tênis no formato Duplas Rotativas. Desenvolvido em parceria com a Universidade Católica de Brasília, orientando squad acadêmica semanalmente.
@@ -78,6 +80,7 @@ Atualmente atuo no **Sistema Boss** (empresa de tecnologia da Agência Sisters e
   </p>
 
 ### 💼 Setteone CRM
+
 - **Contexto:** Setteone (2025)
 - **Tecnologias:** Flutter, React Native, SQLite, Firestore, FFmpeg
 - **Atuação:** Aplicação móvel corporativa com arquitetura offline-first para auditorias de campo, sincronização em segundo plano e compressão de áudio local.
@@ -88,6 +91,7 @@ Atualmente atuo no **Sistema Boss** (empresa de tecnologia da Agência Sisters e
   </p>
 
 ### 🌱 Movimento Vida 360
+
 - **Contexto:** Sistema Boss (2026)
 - **Tecnologias:** React Native, Expo, EAS, Node.js, YouTube Live API
 - **Atuação:** Plataforma corporativa de transmissões ao vivo e bem-estar para servidores públicos. Pipeline com builds automáticos via EAS e atualizações OTA sem necessidade de nova revisão nas lojas.
@@ -102,24 +106,28 @@ Atualmente atuo no **Sistema Boss** (empresa de tecnologia da Agência Sisters e
 ## Plataformas Web & SaaS em Produção
 
 ### 🏃 Sisters Esportes & Organizador
+
 - **Contexto:** Sistema Boss (2026)
 - **Tecnologias:** Next.js, TypeScript, Node.js, Prisma, Webhooks de Pagamento
 - **Atuação:** Plataforma de criação e venda de inscrições para corridas de rua com checkout integrado (Pix e cartão), gestão de lotes e painel do organizador.
 - **Links:** [organizador.agenciasisters.com.br ↗](https://organizador.agenciasisters.com.br/) · [Portal Esportes ↗](https://esportes.agenciasisters.com.br/)
 
 ### 📅 Agendai SaaS
+
 - **Contexto:** Exímia Tech (2025)
 - **Tecnologias:** Next.js, TypeScript, PostgreSQL, Row Level Security (RLS)
 - **Atuação:** Sistema SaaS white-label para agendamento online com isolamento de dados por organização via RLS, automação de mensagens e métricas operacionais.
 - **Links:** [agendai.tec.br ↗](https://agendai.tec.br/)
 
 ### 🏢 ERP SGP Condomínios
+
 - **Contexto:** Exímia Tech (2025)
 - **Tecnologias:** React, TypeScript, Node.js, PostgreSQL, RBAC
 - **Atuação:** ERP completo para gestão de condomínios com 24+ telas responsivas, controle de acesso por papéis e permissões (RBAC) e financeiro multi-tenant.
-- **Links:** *Projeto corporativo privado sob NDA*
+- **Links:** _Projeto corporativo privado sob NDA_
 
 ### ⚡ Exímia Tech
+
 - **Contexto:** Site Institucional (2025)
 - **Tecnologias:** Next.js, TypeScript, Tailwind CSS
 - **Atuação:** Portal institucional da consultoria de produtos digitais, apresentando soluções de software e produtos entregues.
